@@ -30,5 +30,5 @@ Advanced Data Structures & Algorithms,
 Cloud & MLOps
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](jiitnsain270@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jiitnsain270@gmail.com) 
 
